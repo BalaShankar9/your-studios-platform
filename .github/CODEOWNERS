@@ -1,0 +1,16 @@
+# CODEOWNERS — gates on the SS00 spine and governance manifests.
+# Per ADR-0000: any change to the frozen spine requires an ADR + POD01 review.
+
+# Spine schemas + freeze manifest — POD01 only
+/packages/contracts/                @BalaShankar9
+/delivery/contracts/                @BalaShankar9
+/docs/adrs/                         @BalaShankar9
+
+# Lint enforcers — POD01 (anyone touching these can bypass governance)
+/tools/lint/                        @BalaShankar9
+
+# Monetization pathway registry — POD07 (currently held by POD01)
+/packages/monetization-pathway-registry/  @BalaShankar9
+
+# CI workflows — POD01
+/.github/workflows/                 @BalaShankar9
