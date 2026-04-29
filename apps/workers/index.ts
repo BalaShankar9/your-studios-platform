@@ -1,6 +1,6 @@
 // apps/workers — Inngest functions host (VND05).
-// status: stub
-// PH01 will register Inngest functions here for the Generation Fabric.
+// status: PH00 — EV30 user.deleted + EV31 mode.changed registered.
 
+export { functions } from "./src/inngest/index.js";
+export { inngest } from "./src/inngest/client.js";
 export const APP_NAME = "your-studios-workers";
-export const STATUS: "stub" = "stub";

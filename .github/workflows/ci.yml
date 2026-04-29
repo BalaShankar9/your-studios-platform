@@ -47,3 +47,6 @@ jobs:
 
       - name: Lint (feature flag registry)
         run: pnpm run lint:flags
+
+      - name: Lint (supabase migrations smoke)
+        run: pnpm run lint:migrations

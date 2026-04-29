@@ -5,12 +5,17 @@
   "type": "module",
   "scripts": {
     "lint": "tsc --noEmit",
-    "test": "echo \"(no workers tests yet)\" && exit 0"
+    "test": "vitest run"
   },
   "dependencies": {
-    "@your-studios/contracts": "workspace:*"
+    "@your-studios/contracts": "workspace:*",
+    "inngest": "^3.27.0",
+    "zod": "^3.23.0"
   },
   "devDependencies": {
-    "typescript": "^5.5.0"
+    "@types/node": "^20.14.0",
+    "typescript": "^5.5.0",
+    "vitest": "^2.0.0"
   }
 }
+

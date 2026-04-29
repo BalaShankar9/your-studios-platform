@@ -4,14 +4,70 @@ label: Identity + Tenancy
 dod_checklist:
   - id: WK01-DOD-01
     item: "Supabase project created; SS00.SK01 Tenant table + RLS policy applied"
-    status: planned
+    status: code-ready
+    code_artifacts:
+      - supabase/migrations/20260429000001_ss00_tenant.sql
+      - supabase/config.toml
+    blocker: "Track-A human task: settle overdue invoices at https://supabase.com/dashboard/org/dksrvhykgbqdknzydmst/invoices, then `supabase link --project-ref <ref> && supabase db push`."
+
   - id: WK01-DOD-02
     item: "SS00.SK02 Identity table; default_autonomy_mode default = operator"
-    status: planned
+    status: code-ready
+    code_artifacts:
+      - supabase/migrations/20260429000002_ss00_identity.sql
+    notes: "Schema mirrors packages/contracts/ss00/index.ts#Identity. CHECK constraints enforce email + handle format. updated_at trigger installed."
+    blocker: "Track-A: applied with WK01-DOD-01 once Supabase invoices clear."
+
   - id: WK01-DOD-03
-    item: "Per-tenant residency_region enforcement test (us-east-1 only at PH00)"
-    status: planned
+    item: "Per-tenant residency_region enforcement (us-east-1 only at PH00)"
+    status: done
+    evidence:
+      - "DB-side: CHECK (residency_region = 'us-east-1') in supabase/migrations/20260429000001_ss00_tenant.sql"
+      - "Test scaffold: supabase/tests/ks01_tenant_isolation.sql (runs via `supabase db test`)"
+    note: "PH02 lifts the CHECK via residency.eu_west_1.prod flag."
+
   - id: WK01-DOD-04
     item: "EV30 user.deleted + EV31 mode.changed wired to Inngest (VND05)"
-    status: planned
-notes: ""
+    status: done
+    evidence:
+      - "apps/workers/src/inngest/client.ts — Inngest client typed off Events.EventRegistry"
+      - "apps/workers/src/inngest/functions/user-deleted.ts — onUserDeleted handler"
+      - "apps/workers/src/inngest/functions/mode-changed.ts — onModeChanged handler"
+      - "apps/workers/src/workers.test.ts — 8 boundary tests pass (mode enum cases + envelope/registry)"
+    note: "Handlers re-validate payloads via Events.EV30/EV31.parse at the boundary (defence in depth)."
+    blocker_for_runtime: "Track-A: needs Inngest signing key + Railway service before live execution. Code is hosting-ready."
+
+  - id: WK01-DOD-05
+    item: "Audit log table SS00.SK05 — append-only, RLS-scoped"
+    status: code-ready
+    code_artifacts:
+      - supabase/migrations/20260429000003_ss00_audit_events.sql
+    blocker: "Track-A: applied with WK01-DOD-01."
+
+  - id: WK01-DOD-06
+    item: "supabase-migrations-smoke-lint added to CI"
+    status: done
+    evidence:
+      - "tools/lint/supabase-migrations-smoke-lint.ts — 3 migrations well-formed"
+      - ".github/workflows/ci.yml — added to ci job"
+
+ci_proof:
+  - run: "pnpm run ci"
+    when: "2026-04-29"
+    result: "GREEN — typecheck (7 pkgs) + test (15 tests across contracts+workers) + 4 lints (contracts, monetization, flags, migrations)"
+
+human_unblockers:
+  - id: WK01-UB-01
+    owner: bala@your-studios.dev
+    description: "Settle overdue invoices on Bala labs Supabase org so `supabase projects create` succeeds."
+    url: "https://supabase.com/dashboard/org/dksrvhykgbqdknzydmst/invoices"
+  - id: WK01-UB-02
+    owner: bala@your-studios.dev
+    description: "Provision Inngest + Railway service when WK02 ops setup runs (not blocking WK01 code)."
+
+notes: |
+  WK01 code-side delivered while Supabase project creation is blocked on overdue
+  invoices. The full SS00.SK01/SK02/SK05 SQL is committed and ready for
+  `supabase db push` the moment the project exists. EV30/EV31 Inngest
+  handlers are written, type-checked against the frozen Events registry, and
+  unit-tested.

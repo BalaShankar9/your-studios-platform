@@ -14,7 +14,8 @@
     "lint:contracts": "tsx tools/lint/contracts-freeze-lint.ts",
     "lint:monetization": "tsx tools/lint/monetization-pathway-required-lint.ts",
     "lint:flags": "tsx tools/lint/feature-flag-registry-lint.ts",
-    "lint:all": "pnpm run lint:contracts && pnpm run lint:monetization && pnpm run lint:flags",
+    "lint:migrations": "tsx tools/lint/supabase-migrations-smoke-lint.ts",
+    "lint:all": "pnpm run lint:contracts && pnpm run lint:monetization && pnpm run lint:flags && pnpm run lint:migrations",
     "ci": "pnpm run typecheck && pnpm run test && pnpm run lint:all"
   },
   "devDependencies": {
