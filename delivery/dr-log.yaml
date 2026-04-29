@@ -1,0 +1,53 @@
+# DR drill log — per 07-OPS §Z.3.
+# Every drill produces an entry. CI lint asserts cadence is met.
+
+drills: []
+
+scheduled:
+  - scenario: "us-east-1 region outage"
+    cadence: quarterly
+    next_due: "2026-04-30"
+    target_rto: "30 minutes"
+    target_rpo: "15 minutes"
+    owner: POD08
+    runbook: delivery/runbooks/region-failover-us-east-1.md
+
+  - scenario: "postgres corruption (logical)"
+    cadence: quarterly
+    next_due: "2026-05-15"
+    target_rto: "2 hours"
+    target_rpo: "1 hour"
+    owner: POD01
+    runbook: null  # to be authored
+
+  - scenario: "data center loss (full region)"
+    cadence: annual
+    next_due: "2026-10-01"
+    target_rto: "8 hours"
+    target_rpo: "4 hours"
+    owner: POD08
+    runbook: null
+
+  - scenario: "ransomware on storage bucket"
+    cadence: quarterly
+    next_due: "2026-05-15"
+    target_rto: "4 hours"
+    target_rpo: "24 hours"
+    owner: POD08
+    runbook: null
+
+  - scenario: "KMS key compromise"
+    cadence: annual
+    next_due: "2026-10-15"
+    target_rto: "6 hours"
+    target_rpo: "0 (re-encrypt)"
+    owner: Sec-lead
+    runbook: null
+
+  - scenario: "OpenRouter / sole-vendor outage"
+    cadence: monthly
+    next_due: "2026-05-01"
+    target_rto: "2 minutes (auto-failover)"
+    target_rpo: "0"
+    owner: POD03
+    runbook: null

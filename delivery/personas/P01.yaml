@@ -1,0 +1,8 @@
+id: P01
+name: Hands-on Creator
+default_autonomy_mode: director  # all 4 trust modes
+preferred_surfaces: [S05, S06, S07]
+typical_pipeline: [SS01, SS02, SS03, SS04, SS05, SS06]
+monetization_default: MN01   # creator-direct
+status: planned
+notes: "Wants leadership + speed. See docs/01-VISION \u00a7Persona Trust Mode Matrix."

@@ -1,0 +1,13 @@
+id: SS18
+name: Brand Steward
+owner_pod: POD08
+co_owner_pod: POD09
+co_ownership_split:
+  POD08: [research, locale_matrix, cultural_QA_panels]
+  POD09: [motion_language, palette, type, design_tokens, RTL_twins]
+phase_introduced: PH02
+status: planned
+tier: ST02
+kill_switches: []
+related_surfaces: []
+notes: "Co-owned per 08-DELIVERY \u00a72."

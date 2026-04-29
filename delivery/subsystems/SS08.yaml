@@ -1,0 +1,9 @@
+id: SS08
+name: Marketing & Advertising
+owner_pod: POD06
+phase_introduced: PH03
+status: planned
+tier: ST03
+kill_switches: [KS06]
+related_surfaces: [S05, S06, S07]
+notes: ""

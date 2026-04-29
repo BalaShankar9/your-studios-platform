@@ -1,0 +1,8 @@
+id: P04
+name: Agency Strategist
+default_autonomy_mode: director
+preferred_surfaces: [S07]
+typical_pipeline: [SS01, SS02, SS04]
+monetization_default: MN04
+status: planned
+notes: "Wants ranked options always (SU03 ranker visible)."

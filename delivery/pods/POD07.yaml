@@ -1,0 +1,10 @@
+id: POD07
+name: Marketplace-Distribution
+reports_to: CRO
+headcount: { start: 3, year_end: 8 }
+owns_subsystems: [SS13, SS14, SS15, SS16, SS17]
+bus_factor: { primary: TBD, backup: TBD }
+on_call: business_hours
+charters:
+  - "Monetization-pathway-registry read-only until PH04 (ADR-0003)"
+  - "MN26/MN27 forward pathways tracked in delivery/backlog/Q3-PH04-*.md"

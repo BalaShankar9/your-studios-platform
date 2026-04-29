@@ -1,0 +1,10 @@
+id: SS11
+name: Distribution
+owner_pod: POD06
+phase_introduced: PH02
+status: planned
+tier: ST02
+kill_switches: [KS08]
+related_events: [EV10]
+related_surfaces: [S05, S06, S07]
+notes: "EV10 asset.published; per-platform variant build."

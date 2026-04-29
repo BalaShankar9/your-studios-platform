@@ -1,0 +1,9 @@
+id: KS12
+scope: unit_economics
+trigger_examples:
+  - "margin breach 24h"
+action: tier downgrade for tenant cohort
+test_cadence: monthly_tabletop
+owner_pod: POD05
+related_subsystems: [SS12, SS20]
+runbook: null

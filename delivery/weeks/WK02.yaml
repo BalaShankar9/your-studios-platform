@@ -1,0 +1,20 @@
+id: WK02
+phase: PH00
+label: Spine Closure + CI Gates
+dod_checklist:
+  - id: WK02-DOD-01
+    item: "All 10 lint rules in delivery/lint/ either implemented as TS or stubbed-failing in CI"
+    status: planned
+  - id: WK02-DOD-02
+    item: "axe-a11y-per-merge gate green on apps/web baseline"
+    status: planned
+  - id: WK02-DOD-03
+    item: "All 14 KS##.yaml have an owner_pod; KS01/02/04/07 quarterly drill scheduled"
+    status: done
+  - id: WK02-DOD-04
+    item: "delivery/dr-log.yaml seeded with first quarterly DR drill date"
+    status: done
+  - id: WK02-DOD-05
+    item: "PH01 entry checklist passes (planned_for_PH01.md)"
+    status: planned
+notes: ""

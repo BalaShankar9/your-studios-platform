@@ -1,0 +1,8 @@
+id: P02
+name: Brand Lead / Solo Founder
+default_autonomy_mode: operator  # ramps to autopilot at high trust
+preferred_surfaces: [S05, S06]
+typical_pipeline: [SS01, SS02, SS03, SS04, SS05]
+monetization_default: MN02   # brand-licensed
+status: planned
+notes: "Delegates execution; reviews at checkpoints."

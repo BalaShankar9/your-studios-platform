@@ -1,0 +1,9 @@
+id: KS03
+scope: model_swap
+trigger_examples:
+  - "quality eval regression > δ"
+action: revert to prior adapter; ADR review
+test_cadence: monthly_tabletop
+owner_pod: POD05
+related_subsystems: [SS20]
+runbook: null

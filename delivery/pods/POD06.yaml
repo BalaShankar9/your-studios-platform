@@ -1,0 +1,10 @@
+id: POD06
+name: Surface-Apps
+reports_to: CPO
+headcount: { start: 5, year_end: 14 }
+owns_subsystems: [SS07, SS08, SS09, SS10, SS11, SS12]
+bus_factor: { primary: TBD, backup: TBD }
+on_call: business_hours
+charters:
+  - "Hero surfaces S05/S06/S07 (Tier-1)"
+  - "Quiet vs Provenance Visible surface logic per ADR-0001 (AB22)"

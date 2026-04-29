@@ -1,0 +1,10 @@
+id: KS13
+scope: security_incident
+trigger_examples:
+  - "active exploit detected"
+action: rotate; isolate; forensic snapshot
+test_cadence: monthly_tabletop
+full_failover_cadence: quarterly
+owner_pod: POD01
+related_subsystems: [SS00, SS15, SS21]
+runbook: null

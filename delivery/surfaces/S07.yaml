@@ -1,0 +1,9 @@
+id: S07
+name: Desktop Creator
+tier: T1
+audience_personas: [P01, P03, P04, P05]
+related_subsystems: [SS02, SS03, SS04, SS07, SS10]
+status: planned
+phase_introduced: PH02
+provenance_default: quiet   # default Quiet per ADR-0001; opt-in to AB22
+notes: "Hero T1 surface; full IX## coverage."

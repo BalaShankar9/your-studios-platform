@@ -1,0 +1,11 @@
+id: SS02
+name: Showrunner & Department Agent Mesh
+owner_pod: POD02
+phase_introduced: PH01
+status: planned
+tier: ST02
+kill_switches: [KS04, KS05]
+related_events: [EV02, EV03]
+related_skills: []
+related_surfaces: [S05, S06, S07]
+notes: "Director / Writer / Editor / Critic mesh. SU03 ranker (G6/OPP-001)."

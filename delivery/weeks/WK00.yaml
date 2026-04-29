@@ -1,0 +1,31 @@
+id: WK00
+phase: PH00
+label: Bootstrap
+dod_checklist:
+  - id: WK00-DOD-01
+    item: "Repo + monorepo wiring committed (root package.json, pnpm-workspace.yaml, tsconfig.base.json)"
+    status: done
+  - id: WK00-DOD-02
+    item: "Vendor accounts provisioned per delivery/vendors.yaml (VND01, VND02, VND04, VND17 minimum)"
+    status: planned
+    blocker: "Track-A human task. WK01 cannot start until VND04 (Supabase) is provisioned."
+  - id: WK00-DOD-03
+    item: "Doppler project initialized (VND17); zero secrets in .env files"
+    status: planned
+    blocker: "Track-A human task."
+  - id: WK00-DOD-04
+    item: "ADR-0000 published; SS00 spine doctrine ratified"
+    status: done
+  - id: WK00-DOD-05
+    item: "POD01 named owners assigned (bus-factor \u22652)"
+    status: planned
+    blocker: "Track-A human task. Awaiting backup owner name; placeholder TBD-2026-Q3 acceptable for code-side gate."
+ci_proof:
+  date: "2026-01-08"
+  commands:
+    - "pnpm install              -> 7 workspace projects installed"
+    - "pnpm run typecheck        -> 6/6 packages OK"
+    - "pnpm run test             -> 7/7 contracts tests pass"
+    - "pnpm run lint:all         -> contracts (13 refs) + monetization (11 files, 0 violations) + flags (8 files, 0 unregistered) all OK"
+notes: ""
+

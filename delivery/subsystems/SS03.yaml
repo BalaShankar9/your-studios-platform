@@ -1,0 +1,12 @@
+id: SS03
+name: Generation Fabric
+owner_pod: POD03
+phase_introduced: PH01
+status: planned
+tier: ST01
+kill_switches: [KS01, KS02, KS03, KS14]
+related_events: [EV04, EV05, EV06]
+related_skills: []
+related_surfaces: [S05, S06, S07]
+related_vendors: [VND08, VND09, VND10, VND11]
+notes: "Multi-vendor adapters. Carbon-aware re-plan (KS14)."

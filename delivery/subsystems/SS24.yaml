@@ -1,0 +1,9 @@
+id: SS24
+name: On-Device / Edge Inference (forward, provisioned)
+owner_pod: POD08
+phase_introduced: PH04+   # forward bet — gated by KS09
+status: provisioned_not_built
+tier: ST03
+kill_switches: [KS09]
+related_surfaces: []
+notes: "ADR required to activate. F-flag controlled."

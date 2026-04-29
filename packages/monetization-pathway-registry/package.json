@@ -1,0 +1,16 @@
+{
+  "name": "@your-studios/monetization-pathway-registry",
+  "version": "0.0.1",
+  "private": true,
+  "description": "Single source of truth for MN## monetization pathways. Per ADR-0003.",
+  "type": "module",
+  "main": "./index.ts",
+  "types": "./index.ts",
+  "scripts": {
+    "lint": "tsc --noEmit",
+    "test": "echo \"(no registry tests yet)\" && exit 0"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.0"
+  }
+}

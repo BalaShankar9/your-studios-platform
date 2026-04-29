@@ -1,0 +1,11 @@
+id: SS01
+name: Intent & Blueprint Service
+owner_pod: POD02
+phase_introduced: PH01
+status: planned
+tier: ST02
+kill_switches: [KS04]
+related_events: [EV01]
+related_skills: []
+related_surfaces: [S01, S05, S06, S07]
+notes: "See docs/04-SUBSYSTEMS.md \u00a7SS01"

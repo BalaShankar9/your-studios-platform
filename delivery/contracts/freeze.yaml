@@ -1,0 +1,65 @@
+# Schema Freeze manifest — produced at WK00.5 per ADR-0000.
+# CI lint `contracts-freeze-lint` reads this file and asserts that every
+# `package_path` exists, every `event_type` has a Zod schema in the
+# events registry, and every `subsystem_skill` resolves to an exported
+# Zod schema in `packages/contracts/ss00/`.
+
+freeze:
+  frozen_at: "2026-01-08T00:00:00Z"
+  frozen_by: "POD01 / Platform-Spine"
+  adr: "ADR-0000"
+  rule: "append-only"
+
+contracts_package: "packages/contracts"
+
+subsystem_skills:
+  - id: SS00.SK01
+    name: Tenant
+    schema_path: "packages/contracts/ss00/index.ts#Tenant"
+  - id: SS00.SK02
+    name: Identity
+    schema_path: "packages/contracts/ss00/index.ts#Identity"
+  - id: SS00.SK03
+    name: Asset
+    schema_path: "packages/contracts/ss00/index.ts#Asset"
+  - id: SS00.SK04
+    name: EvidencePack
+    schema_path: "packages/contracts/ss00/index.ts#EvidencePack"
+    notes: "Sum type per ADR-0002 (EvpPublic + EvpPrivate)."
+  - id: SS00.SK05
+    name: AuditEvent
+    schema_path: "packages/contracts/ss00/index.ts#AuditEvent"
+
+events:
+  - id: EV01
+    type: blueprint.created
+    schema_path: "packages/contracts/events/index.ts#EV01_blueprint_created"
+  - id: EV04
+    type: safety.verdict
+    schema_path: "packages/contracts/events/index.ts#EV04_safety_verdict"
+  - id: EV09
+    type: asset.finalized
+    schema_path: "packages/contracts/events/index.ts#EV09_asset_finalized"
+  - id: EV10
+    type: asset.published
+    schema_path: "packages/contracts/events/index.ts#EV10_asset_published"
+  - id: EV19
+    type: revenue.event
+    schema_path: "packages/contracts/events/index.ts#EV19_revenue_event"
+  - id: EV20
+    type: cost.event
+    schema_path: "packages/contracts/events/index.ts#EV20_cost_event"
+  - id: EV30
+    type: user.deleted
+    schema_path: "packages/contracts/events/index.ts#EV30_user_deleted"
+  - id: EV31
+    type: mode.changed
+    schema_path: "packages/contracts/events/index.ts#EV31_mode_changed"
+  # EV02, EV03, EV05..EV08, EV11..EV18, EV21..EV29, EV32 — to be added as
+  # they are normalized into the spine. Every addition is append-only.
+
+evolution:
+  add_field: allowed_optional_only
+  remove_field: requires_adr_and_2_release_deprecation
+  rename_field: forbidden
+  major_version_bump: requires_adr

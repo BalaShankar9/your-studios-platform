@@ -1,0 +1,12 @@
+id: KS04
+scope: autopilot_channel
+trigger_examples:
+  - "SLA breach"
+  - "cost ceiling breach"
+  - "safety breach"
+action: rollback to last MS; freeze writes
+test_cadence: monthly_tabletop
+full_failover_cadence: quarterly
+owner_pod: POD06
+related_subsystems: [SS07, SS11]
+runbook: null

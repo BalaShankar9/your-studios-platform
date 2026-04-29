@@ -1,0 +1,40 @@
+id: SS00
+name: Platform Spine
+owner_pod: POD01
+tier: ST01
+
+bound_subsystems: []
+
+skills:
+  - id: SS00.SK01
+    schema_path: packages/contracts/ss00/index.ts#Tenant
+  - id: SS00.SK02
+    schema_path: packages/contracts/ss00/index.ts#Identity
+  - id: SS00.SK03
+    schema_path: packages/contracts/ss00/index.ts#Asset
+  - id: SS00.SK04
+    schema_path: packages/contracts/ss00/index.ts#EvidencePack
+    notes: "Sum type per ADR-0002."
+  - id: SS00.SK05
+    schema_path: packages/contracts/ss00/index.ts#AuditEvent
+
+slos:
+  - id: SLO-SS00-AVAILABILITY
+    target: "99.9% monthly"
+    dashboard: null
+
+kill_switches:
+  - KS01  # multi-tenant isolation
+  - KS10  # signing key compromise
+  - KS13  # compliance
+
+dr_drill:
+  scheduled: true
+  scenario: "us-east-1 region outage"
+  cadence: quarterly
+
+evidence:
+  test_coverage_report: null
+  staging_traffic_link: null
+  runbook: delivery/runbooks/region-failover-us-east-1.md
+  multi_tenant_isolation_spec: null

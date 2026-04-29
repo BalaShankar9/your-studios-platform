@@ -1,0 +1,9 @@
+id: KS14
+scope: sustainability
+trigger_examples:
+  - "carbon budget breach"
+action: shift renders to greener regions/windows
+test_cadence: monthly_tabletop
+owner_pod: POD03
+related_subsystems: [SS00, SS21]
+runbook: null

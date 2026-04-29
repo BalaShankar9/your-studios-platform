@@ -1,0 +1,8 @@
+id: P05
+name: Operator
+default_autonomy_mode: operator
+preferred_surfaces: [S07]
+typical_pipeline: [full_mesh]
+monetization_default: MN01
+status: planned
+notes: "Volume work; Director engaged when stakes rise."

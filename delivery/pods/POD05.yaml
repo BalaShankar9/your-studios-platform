@@ -1,0 +1,10 @@
+id: POD05
+name: Performance-Memory
+reports_to: CTO
+headcount: { start: 3, year_end: 6 }
+owns_subsystems: [SS20]
+bus_factor: { primary: TBD, backup: TBD }
+on_call: business_hours
+charters:
+  - "perf_memory feeds SU03 ranker (closes G6 fully at WK20)"
+  - "EVP-PRIVATE atomic production with EVP-PUBLIC (ADR-0002)"

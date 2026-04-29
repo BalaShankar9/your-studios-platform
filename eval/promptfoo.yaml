@@ -1,0 +1,13 @@
+# promptfoo eval scaffold — status: stub
+# PH01 will populate provider matrix and red-team test cases.
+# Per delivery/observability/dashboards.yaml: eval results feed gold-set drift detector.
+
+description: "Your Studios — gold-set + red-team eval suite (stub)"
+
+prompts: []
+providers: []
+tests: []
+
+defaultTest:
+  options:
+    cache: true

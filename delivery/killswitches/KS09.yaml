@@ -1,0 +1,9 @@
+id: KS09
+scope: forward_bet
+trigger_examples:
+  - "no-go signal hit on forward bet"
+action: turn off F-flag; sunset window
+test_cadence: monthly_tabletop
+owner_pod: POD08
+related_subsystems: [SS24, SS25]
+runbook: null

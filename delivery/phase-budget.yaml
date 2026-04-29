@@ -1,0 +1,38 @@
+# Phase budget envelope. Source of truth: docs/10-BUILD.md \u00a73.
+# Format: rolling 22-week build window, 4 phases. Cents-of-USD only.
+
+phase_budget:
+  PH00:
+    weeks: [WK00, WK00.5, WK01, WK02]
+    label: Spine
+    compute_usd_cap: 5000
+    vendor_usd_cap: 1500
+    headcount_envelope: 12
+  PH01:
+    weeks: [WK03, WK04, WK05, WK06, WK07, WK08]
+    label: Generation Fabric
+    compute_usd_cap: 35000
+    vendor_usd_cap: 12000
+    headcount_envelope: 22
+  PH02:
+    weeks: [WK09, WK10, WK11, WK12, WK13, WK14]
+    label: Product Surfaces + Trust Center
+    compute_usd_cap: 80000
+    vendor_usd_cap: 25000
+    headcount_envelope: 38
+  PH03:
+    weeks: [WK15, WK16, WK17, WK18]
+    label: Performance Memory + Localization
+    compute_usd_cap: 110000
+    vendor_usd_cap: 35000
+    headcount_envelope: 56
+  PH04:
+    weeks: [WK19, WK20, WK21, WK22]
+    label: Monetization + Marketplace
+    compute_usd_cap: 160000
+    vendor_usd_cap: 55000
+    headcount_envelope: 76
+
+evolution_rule: |
+  Per-cap increase requires an ADR + Finance sign-off. Per-cap decrease may be
+  recorded inline. Lint `phase-budget-cap` (planned) gates merges.

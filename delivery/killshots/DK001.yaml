@@ -1,0 +1,17 @@
+id: DK001
+title: Spine SS00 contracts freeze with zero downstream rework
+quarter: Q1-PH00
+hypothesis: |
+  If SS00.SK01..SK05 are frozen at WK00.5 with append-only evolution rules
+  (ADR-0000), then PH01..PH04 implementation pods can ship without a single
+  retroactive schema migration on the spine.
+success_metric: |
+  Zero `delivery/contracts/freeze.yaml` rule violations through WK22 + zero
+  ADR-bypass commits to packages/contracts/ss00/**.
+no_go_criteria: |
+  >0 retroactive migrations on SS00.SK01..SK05 between WK01 and WK22.
+owner_pod: POD01
+related_subsystems: [SS00]
+related_pathways: []
+status: active
+notes: "ADR-0000 is the doctrine; this killshot proves it."

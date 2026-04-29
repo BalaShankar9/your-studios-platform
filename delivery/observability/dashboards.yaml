@@ -1,0 +1,9 @@
+# Dashboard registry — referenced by quality-slo-coverage-lint.
+# Every Q##→SLO## binding from 01-VISION §13.3 must have an entry here.
+
+dashboards: []
+# Example shape:
+#   - q: Q01
+#     slo: SLO-Q01-PCT
+#     axiom_url: "https://app.axiom.co/<org>/dashboards/<id>"
+#     owner_pod: POD08

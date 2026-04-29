@@ -1,0 +1,32 @@
+# delivery/stories/<story-id>.yaml — one file per story.
+# CI lint `story-killswitch-dep-lint` asserts kill_switch_dependencies present.
+
+id: ST-YYYY-MM-DD-<slug>
+title: <one-line description>
+owner_pod: POD##
+status: draft  # draft | in-progress | review | shipped | abandoned
+
+linked:
+  epic: EP-<...>
+  rfc: null
+  adr: null
+  ucs: []
+  evs: []
+  subsystems: []
+
+# REQUIRED — every story declares which kill switches its code paths bind to.
+# Use [KS00] if no KS## is touched (KS00 = none, greenfield-internal-only).
+kill_switch_dependencies: [KS00]
+
+acceptance:
+  - <criterion 1>
+  - <criterion 2>
+
+a11y:
+  axe_baseline_required: true   # per BC08 / N21
+
+definition_of_done:
+  - tests green
+  - axe-a11y-per-merge green
+  - SLO dashboard updated
+  - runbook updated if user-facing

@@ -1,0 +1,9 @@
+id: S01
+name: Voice Intake
+tier: T2
+audience_personas: [P01, P02, P06]
+related_subsystems: [SS01, SS02]
+status: planned
+phase_introduced: PH02
+provenance_default: visible
+notes: "Voice-first capture surface."

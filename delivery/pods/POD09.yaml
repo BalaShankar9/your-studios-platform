@@ -1,0 +1,19 @@
+id: POD09
+name: Design-System
+reports_to: CPO
+headcount: { start: 3, year_end: 8 }
+owns_subsystems: []   # primary owns design tokens; SS18/SS19 co-owned
+co_owned_subsystems:
+  - id: SS18
+    co_pod: POD08
+    primary_for: [motion_language, palette, type, design_tokens, RTL_twins]
+  - id: SS19
+    co_pod: POD08
+    primary_for: [motion_language, palette, type, design_tokens, RTL_twins]
+owns_artifact_namespaces: [VL, DT, MO, IX, LZ, FB, PB, UC, WF]
+bus_factor: { primary: TBD, backup: TBD }
+on_call: business_hours
+charters:
+  - "Design tokens are source of truth (no raw hex/px/ms in apps/web — design-token-only-lint)"
+  - "Logical CSS properties only outside layout primitives (G8 closed PH00)"
+  - "axe-core per-merge a11y gate (G10 closed PH00)"

@@ -1,0 +1,9 @@
+id: S06
+name: Tablet Creator
+tier: T1
+audience_personas: [P01, P02, P06]
+related_subsystems: [SS02, SS03, SS04, SS07]
+status: planned
+phase_introduced: PH02
+provenance_default: visible
+notes: "Hero T1 surface."

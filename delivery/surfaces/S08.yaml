@@ -1,0 +1,10 @@
+id: S08
+name: Trust Center
+tier: T1
+audience_personas: [P01, P02, P03, P04, P05, P06, P07]
+related_subsystems: [SS14, SS15, SS21]
+status: planned
+phase_introduced: PH02
+provenance_default: visible   # always AB22 ON (Audit Inspector)
+related_flags: [provenance.audit_inspector.prod]
+notes: "Hero T1 surface; ADR-0001 audit inspector home."

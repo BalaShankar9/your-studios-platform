@@ -1,0 +1,9 @@
+id: KS11
+scope: likeness_dispute
+trigger_examples:
+  - "takedown demand"
+action: revoke license; remove derived assets
+test_cadence: monthly_tabletop
+owner_pod: POD07
+related_subsystems: [SS14]
+runbook: null

@@ -1,0 +1,11 @@
+id: SS12
+name: Monetization
+owner_pod: POD06
+phase_introduced: PH04
+status: planned
+tier: ST02
+kill_switches: [KS12]
+related_events: [EV19]
+related_surfaces: [S15]
+related_pathways: [MN00, MN01, MN02, MN03, MN04, MN05, MN06, MN07, MN08, MN09, MN10, MN11, MN12, MN13, MN14, MN15, MN16, MN17, MN18, MN19, MN20, MN21, MN22, MN23, MN24, MN25]
+notes: "Read-only registry MN00-MN25 (ADR-0003). MN26/MN27 forward-commented in code."

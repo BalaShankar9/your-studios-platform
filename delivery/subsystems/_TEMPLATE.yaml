@@ -1,0 +1,33 @@
+# delivery/subsystems/SS##.yaml — one file per subsystem.
+# CI lint `subsystem-tier-acceptance-lint` asserts tier promotion gates.
+
+id: SS##
+name: <subsystem name>
+owner_pod: POD##
+tier: ST01  # ST01..ST05; do not edit without meeting acceptance criteria
+
+bound_subsystems:
+  - SS00  # spine
+
+skills:
+  - id: SS##.SK01
+    schema_path: packages/<...>
+
+slos:
+  - id: SLO-<...>-<...>
+    target: "..."
+    dashboard: delivery/observability/dashboards/<file>.json
+
+kill_switches:
+  - KS##
+
+dr_drill:
+  scheduled: false
+  scenario: null
+  cadence: null
+
+evidence:
+  test_coverage_report: null    # path to last coverage report
+  staging_traffic_link: null    # Axiom query URL
+  runbook: null                 # delivery/runbooks/<file>.md
+  multi_tenant_isolation_spec: null  # Playwright spec path

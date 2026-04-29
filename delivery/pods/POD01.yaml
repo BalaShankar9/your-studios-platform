@@ -1,0 +1,16 @@
+id: POD01
+name: Platform-Spine
+reports_to: CTO
+headcount:
+  start: 4
+  year_end: 8
+owns_subsystems: [SS00]
+owns_skills: [SS00.SK01, SS00.SK02, SS00.SK03, SS00.SK04, SS00.SK05]
+owns_events: [EV01, EV02, EV03, EV04, EV05, EV06, EV07, EV08, EV09, EV10, EV30, EV31, EV32]
+bus_factor:
+  primary: TBD
+  backup: TBD
+on_call: 24x7  # T1 spine
+charters:
+  - "Spine before limbs (08-DELIVERY §1)"
+  - "Schema-first; freeze owned by this pod (ADR-0000)"

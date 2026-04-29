@@ -1,0 +1,9 @@
+id: KS05
+scope: safety_p1
+trigger_examples:
+  - "confirmed P1 unsafe output"
+action: freeze affected pipelines; SS21 incident; public notice
+test_cadence: monthly_tabletop
+owner_pod: POD04
+related_subsystems: [SS15, SS21]
+runbook: null

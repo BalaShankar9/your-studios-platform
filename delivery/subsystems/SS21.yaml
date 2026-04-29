@@ -1,0 +1,10 @@
+id: SS21
+name: Trust Center & Transparency
+owner_pod: POD04
+phase_introduced: PH02
+status: planned
+tier: ST01
+kill_switches: [KS05, KS07, KS10, KS13]
+related_events: [EV04]
+related_surfaces: [S08]
+notes: "Audit Inspector behind provenance.audit_inspector.prod flag (ADR-0001)."

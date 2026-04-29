@@ -1,0 +1,10 @@
+id: R000   # replace with R### on use
+title: <one-line risk statement>
+likelihood: L | M | H
+impact: L | M | H
+owner_pod: POD0#
+mitigations:
+  - <action>
+related_killswitches: [KS##]
+status: open | mitigated | closed
+notes: ""

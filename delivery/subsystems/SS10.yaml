@@ -1,0 +1,9 @@
+id: SS10
+name: 3D / Cinematic / Real-Time
+owner_pod: POD06
+phase_introduced: PH04
+status: planned
+tier: ST03
+kill_switches: []
+related_surfaces: [S07]
+notes: ""

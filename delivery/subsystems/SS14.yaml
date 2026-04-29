@@ -1,0 +1,12 @@
+id: SS14
+name: Rights, Consent & Provenance
+owner_pod: POD07
+phase_introduced: PH01
+status: planned
+tier: ST01
+kill_switches: [KS06, KS11]
+related_events: []
+related_skills: [SS00.SK04]
+related_surfaces: [S08]
+related_vendors: [VND14]
+notes: "C2PA + Sigstore + OpenTimestamps. EVP split (ADR-0002)."

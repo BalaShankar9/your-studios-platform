@@ -1,0 +1,11 @@
+id: SS15
+name: Safety, Policy & Compliance
+owner_pod: POD07
+phase_introduced: PH01
+status: planned
+tier: ST01
+kill_switches: [KS05, KS06, KS10, KS13]
+related_events: [EV04]
+related_surfaces: [S08]
+related_vendors: [VND15]
+notes: "OPA + OpenAI Moderation + Llama Guard 3. SS21 surfaces verdicts."

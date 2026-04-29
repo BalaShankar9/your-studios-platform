@@ -1,0 +1,9 @@
+id: KS06
+scope: rights_violation
+trigger_examples:
+  - "rights claim verified"
+action: takedown + revocation hook + comms
+test_cadence: monthly_tabletop
+owner_pod: POD07
+related_subsystems: [SS14, SS15]
+runbook: null

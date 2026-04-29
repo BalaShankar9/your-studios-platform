@@ -1,0 +1,16 @@
+{
+  "name": "@your-studios/tools",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "lint": "tsc --noEmit",
+    "test": "echo \"(no tools tests yet)\" && exit 0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.5.0",
+    "yaml": "^2.5.0"
+  }
+}

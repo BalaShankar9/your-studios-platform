@@ -1,0 +1,19 @@
+id: POD08
+name: Foundation-Research
+reports_to: Chief Scientist
+headcount: { start: 4, year_end: 10 }
+owns_subsystems: [SS22, SS23, SS24, SS25]
+# SS18 + SS19 are co-owned with POD09 (see co_owned_subsystems below)
+# Co-ownership rule per 08-DELIVERY §2
+co_owned_subsystems:
+  - id: SS18
+    co_pod: POD09
+    primary_for: [research, locale_matrix, cultural_QA_panels]
+  - id: SS19
+    co_pod: POD09
+    primary_for: [research, locale_matrix, cultural_QA_panels]
+bus_factor: { primary: TBD, backup: TBD }
+on_call: business_hours
+charters:
+  - "Tenant residency (us-east-1 / eu-west-1 / ap-southeast-1)"
+  - "Forward subsystems SS24 / SS25 provisioned, not built"

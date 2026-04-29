@@ -1,0 +1,12 @@
+id: R018
+title: Founder bus factor (single-deep critical knowledge in spine pod)
+likelihood: M
+impact: H
+owner_pod: POD01
+mitigations:
+  - "Bus-factor invariant: \u22652 named owners per SS## (08-DELIVERY \u00a72)"
+  - "Pair-rotation on POD01 schema work"
+  - "Quarterly disaster-recovery drill that excludes founder access"
+related_killswitches: []
+status: open
+notes: "Tracked since 08-DELIVERY \u00a79."

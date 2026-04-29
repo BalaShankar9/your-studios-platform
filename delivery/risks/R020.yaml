@@ -1,0 +1,13 @@
+id: R020
+title: Brand/reputation incident from a viral mis-generation
+likelihood: M
+impact: H
+owner_pod: POD05
+mitigations:
+  - "KS08 distribution-platform pause"
+  - "SEV1 incident response runbook in delivery/runbooks/"
+  - "Public communication runbook (planned)"
+  - "Llama Guard 3 + OpenAI Moderation + OPA edge filter (SS15)"
+related_killswitches: [KS08]
+status: open
+notes: "08-DELIVERY \u00a7Risk Register row R020."

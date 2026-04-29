@@ -1,0 +1,10 @@
+id: KS08
+scope: distribution_platform
+trigger_examples:
+  - "platform policy change"
+action: pause publish to surface; variant rebuild
+test_cadence: monthly_tabletop
+owner_pod: POD06
+related_subsystems: [SS11]
+runbook: null
+related_risks: [R020]

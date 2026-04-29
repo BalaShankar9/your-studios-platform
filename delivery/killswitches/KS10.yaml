@@ -1,0 +1,9 @@
+id: KS10
+scope: regulatory
+trigger_examples:
+  - "new ban or mandate published"
+action: jurisdiction freeze list updated
+test_cadence: monthly_tabletop
+owner_pod: POD04
+related_subsystems: [SS15, SS21]
+runbook: null

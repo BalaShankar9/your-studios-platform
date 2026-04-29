@@ -1,0 +1,8 @@
+id: P07
+name: Brand Marketer
+default_autonomy_mode: autopilot   # PH02 mobile, ramps to operator
+preferred_surfaces: [S05]
+typical_pipeline: [SS01, SS02, SS04]
+monetization_default: MN02
+status: planned
+notes: "Approves runs, light steering."

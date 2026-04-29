@@ -1,0 +1,8 @@
+id: P06
+name: Educator
+default_autonomy_mode: director
+preferred_surfaces: [S05, S06, S07]
+typical_pipeline: [SS01, SS02, SS03, SS05, SS06]
+monetization_default: MN05
+status: planned
+notes: "Pedagogy needs scaffolding; provenance-visible default per AB22 (ADR-0001)."

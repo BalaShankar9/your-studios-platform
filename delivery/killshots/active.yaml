@@ -1,0 +1,8 @@
+# Active killshots — cap \u22643 per quarter (08-DELIVERY \u00a73 governance).
+# Append-only; closed killshots stay listed with terminal status.
+
+quarter: Q1-PH00
+cap: 3
+active:
+  - DK001
+notes: "PH00 spine-only: a single foundational killshot is sufficient."

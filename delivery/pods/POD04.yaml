@@ -1,0 +1,10 @@
+id: POD04
+name: Quality-Trust
+reports_to: Chief Trust Officer
+headcount: { start: 3, year_end: 7 }
+owns_subsystems: [SS05, SS06, SS21]
+bus_factor: { primary: TBD, backup: TBD }
+on_call: 24x7  # safety
+charters:
+  - "Q01..Q08 quality SLOs (07-QSO)"
+  - "Trust Center surface S08 (T1 hero)"

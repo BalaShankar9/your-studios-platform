@@ -1,0 +1,10 @@
+id: POD03
+name: Generation-Fabric
+reports_to: CTO
+headcount: { start: 5, year_end: 12 }
+owns_subsystems: [SS03, SS04]
+bus_factor: { primary: TBD, backup: TBD }
+on_call: business_hours
+charters:
+  - "Multi-vendor adapters per VND09–VND13"
+  - "Carbon-aware re-plan when KS02 fires"

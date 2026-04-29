@@ -1,0 +1,9 @@
+id: S05
+name: Mobile Creator
+tier: T1
+audience_personas: [P01, P02, P05, P06, P07]
+related_subsystems: [SS02, SS03, SS04, SS07, SS11]
+status: planned
+phase_introduced: PH02
+provenance_default: visible   # AB22 ON for educator/trust paths (ADR-0001)
+notes: "Hero T1 surface (09-FRONTEND_DESIGN \u00a7Tier-1)."

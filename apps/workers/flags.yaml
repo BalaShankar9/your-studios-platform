@@ -1,0 +1,47 @@
+# Feature flag registry — single source of truth per BC22 / 10-BUILD_PLAN §8.
+# Every flag referenced in code MUST appear here with a sunset_target.
+# Naming: {feature}.{sub_feature}.{env}
+# Rollout: forward_0 | non_breaking_auto_ramp_10 | breaking_manual_staged
+
+flags:
+  - name: studio.cost_meter.dev
+    description: "UC0xx CostMeter live-cost overlay (per OPP-002)."
+    rollout: forward_0
+    owner_pod: POD09
+    sunset_target: "2026-09-30"
+    adr: null
+
+  - name: studio.cost_meter.prod
+    description: "UC0xx CostMeter live-cost overlay (per OPP-002)."
+    rollout: breaking_manual_staged
+    owner_pod: POD09
+    sunset_target: permanent
+    adr: null
+
+  - name: provenance.audit_inspector.prod
+    description: "UC0xx AuditInspector long-press / Cmd+I drawer per ADR-0001."
+    rollout: non_breaking_auto_ramp_10
+    owner_pod: POD09
+    sunset_target: permanent
+    adr: ADR-0001
+
+  - name: monetization.pathway_registry.prod
+    description: "Read pathway_id from Asset rows; emit MN events. ADR-0003."
+    rollout: forward_0
+    owner_pod: POD07
+    sunset_target: permanent
+    adr: ADR-0003
+
+  - name: residency.eu_west_1.prod
+    description: "Tenant residency routing to eu-west-1."
+    rollout: breaking_manual_staged
+    owner_pod: POD08
+    sunset_target: permanent
+    adr: null
+
+  - name: provenance.evp_split.prod
+    description: "Atomic EVP-PUBLIC + EVP-PRIVATE production per ADR-0002."
+    rollout: breaking_manual_staged
+    owner_pod: POD05
+    sunset_target: permanent
+    adr: ADR-0002

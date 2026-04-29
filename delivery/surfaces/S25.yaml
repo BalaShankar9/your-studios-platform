@@ -1,0 +1,9 @@
+id: S25
+name: Marketplace Storefront
+tier: T2
+audience_personas: [P01, P06]
+related_subsystems: [SS16]
+status: planned
+phase_introduced: PH04
+provenance_default: visible
+notes: "Marketplace listings + buyer flows."

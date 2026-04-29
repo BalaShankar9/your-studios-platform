@@ -1,0 +1,13 @@
+id: SS19
+name: Localization & Cultural QA
+owner_pod: POD08
+co_owner_pod: POD09
+co_ownership_split:
+  POD08: [research, locale_matrix, cultural_QA_panels]
+  POD09: [RTL_twins, design_tokens]
+phase_introduced: PH03
+status: planned
+tier: ST02
+kill_switches: [KS10]
+related_surfaces: []
+notes: ""

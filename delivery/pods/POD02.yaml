@@ -1,0 +1,10 @@
+id: POD02
+name: Intent-Showrunner
+reports_to: CTO
+headcount: { start: 4, year_end: 9 }
+owns_subsystems: [SS01, SS02]
+bus_factor: { primary: TBD, backup: TBD }
+on_call: business_hours
+charters:
+  - "Director / Writer / Editor / Critic agent mesh (SS02)"
+  - "SU03 ranker — ≥3 candidates per Director presentation (G6/OPP-001)"

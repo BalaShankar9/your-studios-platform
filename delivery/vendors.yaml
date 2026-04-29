@@ -1,0 +1,137 @@
+# Vendor registry — single source of truth per BC06 / 10-BUILD §2.
+# A PR may not add a new VND## without an ADR + an entry here + a typed adapter
+# implementing the VendorAdapter contract (10-BUILD §2.4).
+# CI lint `vendor-registry-lint` (planned) cross-checks adapter file existence.
+
+freeze:
+  rule: append-only
+  enforced_by: docs/adrs/ADR-TEMPLATE.md   # any addition requires ADR
+
+vendors:
+  - id: VND01
+    category: source_control_ci
+    primary: GitHub + GitHub Actions
+    rationale: native dev workflow; free private orgs; MCP-friendly
+    adapter_path: null
+
+  - id: VND02
+    category: frontend_hosting
+    primary: Vercel
+    rationale: Next.js 15 parity; preview deploys gate Q## evidence
+    adapter_path: infra/vercel.json
+
+  - id: VND03
+    category: workers
+    primary: Railway
+    rationale: persistent volumes; deploy-from-GH per service
+    adapter_path: infra/railway.toml
+
+  - id: VND04
+    category: db_auth_storage_realtime
+    primary: Supabase
+    rationale: 5 concerns, 1 vendor; RLS = multi-tenant moat
+    adapter_path: packages/db/supabase.ts
+
+  - id: VND05
+    category: queue
+    primary: Inngest
+    rationale: AI-native, deterministic; backbone for EV## fan-out
+    adapter_path: packages/jobs/inngest.ts
+
+  - id: VND06
+    category: cache_kv
+    primary: Upstash Redis
+    rationale: serverless pay-per-request
+    adapter_path: packages/cache/upstash.ts
+
+  - id: VND07
+    category: object_storage
+    primary: Cloudflare R2
+    activated_phase: PH02
+    rationale: zero egress fees for video
+    adapter_path: packages/storage/r2.ts
+
+  - id: VND08
+    category: llm_router
+    primary: OpenRouter (prod) + Ollama (dev) + Anthropic + Groq
+    rationale: one key → all frontier models; Ollama = $0 dev iteration
+    adapter_path: packages/llm/router.ts
+
+  - id: VND09
+    category: image_gen
+    primary: Replicate + fal.ai
+    adapter_path: packages/gen/image.ts
+
+  - id: VND10
+    category: video_gen
+    primary: Veo 3 (Vertex) + Luma + Kling + Pika
+    rationale: Veo 3 ships native audio + 8s coherence
+    adapter_path: packages/gen/video.ts
+
+  - id: VND11
+    category: voice_tts
+    primary: ElevenLabs (T1) + Cartesia (T2) + OpenAI TTS (fallback)
+    adapter_path: packages/gen/voice.ts
+
+  - id: VND12
+    category: music_gen
+    primary: Suno v4 + Udio + MusicGen (open fallback)
+    monetization_gate: MN10  # ADR-0003: PRO-licensed pathway only
+    adapter_path: packages/gen/music.ts
+
+  - id: VND13
+    category: audio_master
+    primary: in-house FFmpeg + LUFS targeting; LANDR escape
+    adapter_path: packages/audio/master.ts
+
+  - id: VND14
+    category: provenance_signing
+    primary: truepic-c2pa + Sigstore + OpenTimestamps
+    rationale: open standards; C2PA table-stakes (BET03)
+    adapter_path: packages/provenance/c2pa.ts
+
+  - id: VND15
+    category: policy_safety
+    primary: OPA (WASM edge) + OpenAI Moderation + Llama Guard 3
+    adapter_path: packages/safety/guard.ts
+
+  - id: VND16
+    category: observability
+    primary: Axiom + Sentry + PostHog
+    adapter_path: packages/obs
+
+  - id: VND17
+    category: secrets
+    primary: Doppler (Infisical OSS escape)
+    adapter_path: null
+
+  - id: VND18
+    category: payments
+    primary: Stripe + Stripe Connect
+    activated_phase: PH04   # Connect for MN## payouts
+    adapter_path: packages/billing/stripe.ts
+
+  - id: VND19
+    category: email
+    primary: Resend
+    adapter_path: packages/email/resend.ts
+
+  - id: VND20
+    category: design_system_tooling
+    primary: Style Dictionary + Storybook 8 + Chromatic
+    adapter_path: design/build
+
+  - id: VND21
+    category: prompt_eval
+    primary: Promptfoo + custom critic harness
+    adapter_path: eval/promptfoo.yaml
+
+  - id: VND22
+    category: embeddings
+    primary: pgvector on Supabase (text-embedding-3-large / voyage-3-large)
+    adapter_path: packages/search/embed.ts
+
+  - id: VND23
+    category: testing
+    primary: Vitest + Playwright + MSW
+    adapter_path: tests

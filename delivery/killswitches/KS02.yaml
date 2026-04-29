@@ -1,0 +1,10 @@
+id: KS02
+scope: gpu_region
+trigger_examples:
+  - "spot evictions > X% / hr"
+action: drain region; reroute renders; carbon-aware re-plan
+test_cadence: monthly_tabletop
+full_failover_cadence: quarterly
+owner_pod: POD03
+related_subsystems: [SS03, SS04]
+runbook: delivery/runbooks/region-failover-us-east-1.md

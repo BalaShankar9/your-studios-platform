@@ -1,0 +1,10 @@
+id: KS07
+scope: data_breach
+trigger_examples:
+  - "unauthorized access detected"
+action: isolate tenant; rotate keys; legal notice
+test_cadence: monthly_tabletop
+full_failover_cadence: quarterly
+owner_pod: POD01
+related_subsystems: [SS00, SS21]
+runbook: null

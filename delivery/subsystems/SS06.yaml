@@ -1,0 +1,9 @@
+id: SS06
+name: News & Informational
+owner_pod: POD04
+phase_introduced: PH03
+status: planned
+tier: ST02
+kill_switches: [KS05, KS10]
+related_surfaces: [S05, S06, S07]
+notes: "Citation grounding; provenance-visible default per AB22 (ADR-0001)."

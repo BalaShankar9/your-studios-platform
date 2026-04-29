@@ -1,0 +1,26 @@
+# Operational budgets — vendor envelopes per VND## per environment.
+# Cross-checked monthly against Stripe + vendor invoices (cost_meter pipeline).
+
+environments: [dev, staging, prod]
+
+vendor_envelopes_usd_per_month:
+  VND02:  { dev: 0,    staging: 50,   prod: 200 }   # Vercel
+  VND03:  { dev: 5,    staging: 50,   prod: 300 }   # Railway
+  VND04:  { dev: 0,    staging: 25,   prod: 599 }   # Supabase Pro
+  VND05:  { dev: 0,    staging: 0,    prod: 50  }   # Inngest
+  VND06:  { dev: 0,    staging: 5,    prod: 50  }   # Upstash
+  VND07:  { dev: 0,    staging: 5,    prod: 100 }   # R2 (PH02+)
+  VND08:  { dev: 50,   staging: 200,  prod: 5000 }  # OpenRouter+Anthropic+Groq
+  VND10:  { dev: 100,  staging: 500,  prod: 12000 } # Veo 3 + Luma + Kling + Pika
+  VND11:  { dev: 25,   staging: 100,  prod: 1500 }  # ElevenLabs + Cartesia
+  VND12:  { dev: 0,    staging: 50,   prod: 800 }   # Suno + Udio (PH02 gated)
+  VND14:  { dev: 0,    staging: 25,   prod: 200 }   # truepic-c2pa
+  VND15:  { dev: 5,    staging: 50,   prod: 400 }   # OPA + safety classifiers
+  VND16:  { dev: 0,    staging: 50,   prod: 350 }   # Axiom+Sentry+PostHog
+  VND17:  { dev: 0,    staging: 19,   prod: 19  }   # Doppler
+
+ceiling_alarm_threshold_pct: 80
+hard_stop_threshold_pct: 110   # KS12 fires
+notes: |
+  This file is read by the cost-meter UI flag (studio.cost_meter.dev / .prod)
+  and by lint `cost-ceiling-lint` (BC16, planned).

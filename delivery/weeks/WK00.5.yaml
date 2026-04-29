@@ -1,0 +1,30 @@
+id: WK00.5
+phase: PH00
+label: Spine Freeze
+freeze_manifest: delivery/contracts/freeze.yaml
+dod_checklist:
+  - id: WK00.5-DOD-01
+    item: "All 5 SS00 skill schemas (SK01..SK05) implemented in packages/contracts/ss00/index.ts"
+    status: done
+  - id: WK00.5-DOD-02
+    item: "All 32 EV## backbone events declared (8 minimum at WK00.5: EV01,04,09,10,19,20,30,31)"
+    status: done
+  - id: WK00.5-DOD-03
+    item: "Round-trip vitest passes (packages/contracts/contracts.test.ts)"
+    status: done
+  - id: WK00.5-DOD-04
+    item: "delivery/contracts/freeze.yaml committed with frozen_at timestamp"
+    status: done
+  - id: WK00.5-DOD-05
+    item: "Lint contracts-freeze-lint runs in CI"
+    status: done
+  - id: WK00.5-DOD-06
+    item: "ADR-0001..0003 published"
+    status: done
+notes: |
+  Spine frozen 2026-01-08 per delivery/contracts/freeze.yaml.
+  Local proof (WK00 build):
+    - pnpm run typecheck     OK (6/6 packages)
+    - pnpm run test          OK (7/7 contracts.test.ts)
+    - pnpm run lint:contracts OK (13 schema refs resolved, symbol-export verified)
+

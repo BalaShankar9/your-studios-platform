@@ -1,0 +1,9 @@
+id: S15
+name: Admin Console
+tier: T1
+audience_personas: [P03]   # studio producers / admins
+related_subsystems: [SS12, SS13, SS17, SS20]
+status: planned
+phase_introduced: PH02
+provenance_default: visible
+notes: "Hero T1 surface; billing, governance, cost meter."

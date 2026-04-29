@@ -1,0 +1,11 @@
+id: DK000   # replace with DK###
+title: <killshot name>
+quarter: Q#-PH##
+hypothesis: <falsifiable claim>
+success_metric: <measurable threshold>
+no_go_criteria: <hard stop>
+owner_pod: POD0#
+related_subsystems: [SS##]
+related_pathways: [MN##]
+status: proposed | active | passed | failed | killed
+notes: ""

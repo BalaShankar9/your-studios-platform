@@ -1,0 +1,11 @@
+id: KS01
+scope: model_provider
+trigger_examples:
+  - "provider outage > 30m"
+  - "price > 2x baseline"
+action: route via fallback adapter; SS22 alert
+test_cadence: monthly_tabletop
+full_failover_cadence: quarterly
+owner_pod: POD03
+related_subsystems: [SS00, SS03]
+runbook: null

@@ -1,0 +1,12 @@
+id: SS05
+name: Music & Audio
+owner_pod: POD04
+phase_introduced: PH02
+status: planned
+tier: ST02
+kill_switches: [KS06]
+related_events: []
+related_surfaces: [S05, S06, S07]
+related_vendors: [VND11, VND12, VND13]
+related_pathways: [MN10]   # ADR-0003: PRO-licensed
+notes: "Suno v4 / Udio / MusicGen + ElevenLabs / Cartesia."

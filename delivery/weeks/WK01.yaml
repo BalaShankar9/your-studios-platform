@@ -1,0 +1,17 @@
+id: WK01
+phase: PH00
+label: Identity + Tenancy
+dod_checklist:
+  - id: WK01-DOD-01
+    item: "Supabase project created; SS00.SK01 Tenant table + RLS policy applied"
+    status: planned
+  - id: WK01-DOD-02
+    item: "SS00.SK02 Identity table; default_autonomy_mode default = operator"
+    status: planned
+  - id: WK01-DOD-03
+    item: "Per-tenant residency_region enforcement test (us-east-1 only at PH00)"
+    status: planned
+  - id: WK01-DOD-04
+    item: "EV30 user.deleted + EV31 mode.changed wired to Inngest (VND05)"
+    status: planned
+notes: ""

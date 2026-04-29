@@ -1,0 +1,9 @@
+id: S22
+name: Developer Console
+tier: T2
+audience_personas: []
+related_subsystems: [SS22]
+status: planned
+phase_introduced: PH04
+provenance_default: visible
+notes: "Public API + SDK docs surface."

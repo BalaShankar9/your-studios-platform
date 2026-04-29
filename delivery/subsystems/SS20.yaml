@@ -1,0 +1,11 @@
+id: SS20
+name: Analytics, Pricing & Revenue Intelligence
+owner_pod: POD05
+phase_introduced: PH03
+status: planned
+tier: ST02
+kill_switches: [KS03, KS12]
+related_events: [EV20]
+related_skills: [SS00.SK05]
+related_surfaces: [S15]
+notes: "Perf-memory feeds SU03 ranker; closes G6 fully at WK20."

@@ -1,0 +1,11 @@
+id: SS04
+name: Video Production
+owner_pod: POD03
+phase_introduced: PH02
+status: planned
+tier: ST01
+kill_switches: [KS01, KS02]
+related_events: [EV07, EV08, EV09]
+related_surfaces: [S05, S06, S07]
+related_vendors: [VND10, VND13]
+notes: "Veo 3 native audio + 8s coherence; FFmpeg master."
