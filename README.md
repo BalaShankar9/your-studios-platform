@@ -1,10 +1,16 @@
+![Your Studios — A foundation for repeatable media workflows.](.github/showcase/banner.svg)
+
+**[Project guide](docs/SHOWCASE.md)** · [Source](https://github.com/BalaShankar9/your-studios-platform) · [Issues](https://github.com/BalaShankar9/your-studios-platform/issues) · [Bala's work](https://github.com/BalaShankar9)
+
+> **Current stage:** Early foundation · web and edge apps are stubs. [See the evidence and next release checklist](docs/SHOWCASE.md).
+
 # Your Studios
 
 > A no-compromise, full-spectrum AI media platform — a fully autonomous content production and monetization engine capable of generating any monetizable digital content at studio-grade quality.
 
 ## Status
 
-**Phase 0 — Planning.** No code yet. This repository contains the master plan: schema-driven, ID-stable, swap-tight, forward-flagged, and CI-enforceable end to end.
+**Phase 0 — Early foundation.** This repository contains the master plan, shared contracts, initial tenant/identity/audit migrations, worker handlers and CI checks. The web and edge applications remain stubs; a complete media-production product is not yet implemented.
 
 ## Documents
 
